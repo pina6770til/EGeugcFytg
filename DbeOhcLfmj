@@ -1,0 +1,13 @@
+```python
+import random
+
+def generate_random_code():
+    alphabet = "abcdefghijklmnopqrstuvwxyz"
+    code = ""
+    for i in range(random.randint(10, 20)):
+        code += random.choice(alphabet)
+    return code
+
+random_code = generate_random_code()
+print(random_code)
+```
